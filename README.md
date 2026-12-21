@@ -5,7 +5,7 @@ Based off of LinkToTheAsh's GameCube forwarder wads, and was created using the t
 
 https://github.com/LinkToTheAsh/GameCube-Banners-for-Wii-USB-Loaders
 
-I have tested these on a real Wii and they work properly.
+These work on Wii but I'm not sure about vWii compatibility since I don't have a WiiU to test them on.
 
 
 
